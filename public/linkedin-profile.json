@@ -2,7 +2,7 @@
   "linkedinHandle": "sahilnarula06skn",
   "linkedinUrl": "https://www.linkedin.com/in/sahilnarula06skn/",
   "githubUsername": "Git-sahilnarula",
-  "lastSynced": "2026-12-29T06:20:55.229Z",
+  "lastSynced": "2026-12-29T19:42:50.323Z",
   "profilePicture": "/sahil2.jpg",
   "fallbackPictures": [
     "/sahil2.jpg",
@@ -289,6 +289,13 @@
       "source": "Event Manager — KAIROS & SIH Coordinator",
       "verified": true,
       "level": 90
+    },
+    {
+      "name": "Wolfram Language",
+      "category": "Web & Engineering",
+      "source": "GitHub Repo: upwork-demand-pricing-dashboard",
+      "verified": true,
+      "level": 82
     }
   ],
   "linkedinCertifications": [
